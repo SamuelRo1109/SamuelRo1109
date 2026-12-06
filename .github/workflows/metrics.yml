@@ -25,7 +25,6 @@ jobs:
           filename: metrics/stats.svg
           base: header, activity, community, repositories
           config_timezone: America/Bogota
-          config_theme: dark
           repositories_affiliations: owner, collaborator, organization_member
 
       # 2) Calendario isométrico: incluye racha actual y mejor racha
@@ -37,7 +36,6 @@ jobs:
           filename: metrics/calendar.svg
           base: ""
           config_timezone: America/Bogota
-          config_theme: dark
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
@@ -50,7 +48,6 @@ jobs:
           filename: metrics/languages.svg
           base: ""
           config_timezone: America/Bogota
-          config_theme: dark
           plugin_languages: yes
           plugin_languages_indepth: yes
           plugin_languages_limit: 8
@@ -67,9 +64,11 @@ jobs:
           filename: metrics/habits.svg
           base: ""
           config_timezone: America/Bogota
-          config_theme: dark
+          repositories_affiliations: owner, collaborator, organization_member
           plugin_habits: yes
           plugin_habits_from: 200
           plugin_habits_days: 14
           plugin_habits_facts: yes
           plugin_habits_charts: yes
+          plugins_errors_fatal: yes
+          debug: yes
