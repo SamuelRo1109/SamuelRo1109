@@ -145,7 +145,7 @@ Actualmente estoy fortaleciendo mis conocimientos en Spring Boot, Flask, diseño
 
 <p align="center">
   <img src="./metrics/languages.svg" alt="Lenguajes más utilizados" width="48%"/>
-  <img src="./metrics/achievements.svg" alt="Logros de GitHub" width="48%"/>
+  <img src="./metrics/habits.svg" alt="Hábitos de código" width="48%"/>
 </p>
 
 
