@@ -4,11 +4,13 @@ on:
   schedule:
     - cron: "17 5 * * *"      # todos los días ~00:17 hora de Bogotá
   workflow_dispatch:           # ejecución manual desde la pestaña Actions
-  push:
-    branches: [main]
 
 permissions:
   contents: write
+
+concurrency:
+  group: metrics
+  cancel-in-progress: true
 
 jobs:
   metrics:
