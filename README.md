@@ -131,14 +131,6 @@ Actualmente estoy fortaleciendo mis conocimientos en Spring Boot, Flask, diseño
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <sub>
-    Las tarjetas se generan a diario dentro de este repositorio con GitHub Actions
-    (<code>.github/workflows/metrics.yml</code>) usando un token propio, por lo que
-    <b>incluyen la actividad de repositorios privados</b> y no dependen de servicios externos.
-  </sub>
-</p>
-
-<p align="center">
   <img src="./metrics/stats.svg" alt="Resumen de actividad en GitHub" width="48%"/>
   <img src="./metrics/calendar.svg" alt="Calendario de contribuciones y rachas" width="48%"/>
 </p>
